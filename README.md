@@ -3,8 +3,7 @@
 **Asignatura:** Mecánica y Electromagnetismo (Tercer Parcial)  
 **Institución:** Instituto Politécnico Nacional – Escuela Superior de Cómputo (ESCOM)  
 **Grupo:** 2CV2  
-**Integrantes:**  
-Moctezuma Pérez Carlo Emiliano  
+**Integrantes:**  Moctezuma Pérez Carlo Emiliano  
 
 ## Descripción
 Aplicación desarrollada en Python que modela sistemas de cargas eléctricas puntuales en 1D y 2D. A partir de la Ley de Coulomb y el principio de superposición, calcula distancias, fuerzas electrostáticas individuales y netas sobre una carga objetivo, así como el campo eléctrico total en múltiples puntos de observación definidos por el usuario, generando representaciones vectoriales gráficas.
@@ -33,7 +32,7 @@ Aplicación desarrollada en Python que modela sistemas de cargas eléctricas pun
 Seleccione la opción 1 para ingresar datos personalizados:
 - Dimensión: 2D
 - Número de cargas: 3
-- - q1 = +2.0 uC en (0.0, 0.0) m
+  - q1 = +2.0 uC en (0.0, 0.0) m
   - q2 = -3.0 uC en (0.40, 0.0) m
   - q3 = +4.0 uC en (0.0, 0.30) m
 - Carga objetivo: 1 (q1)
